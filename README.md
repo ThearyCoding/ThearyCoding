@@ -6,7 +6,6 @@ I'm a software developer with **2+ years of experience** building mobile and web
 
 ### 🚀 About Me
 
-* Currently working as a **Software Developer at AMK Bank**
 * Experienced in **Flutter / Dart** mobile development
 * Backend development with **Node.js, Express & TypeScript**
 * Working with **PostgreSQL, MongoDB & Redis**
